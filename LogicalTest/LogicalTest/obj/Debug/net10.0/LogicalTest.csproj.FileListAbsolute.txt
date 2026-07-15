@@ -1,0 +1,14 @@
+C:\Users\TTS USER\Desktop\preinterview-test\celestica\LogicalTest\LogicalTest\bin\Debug\net10.0\LogicalTest.exe
+C:\Users\TTS USER\Desktop\preinterview-test\celestica\LogicalTest\LogicalTest\bin\Debug\net10.0\LogicalTest.deps.json
+C:\Users\TTS USER\Desktop\preinterview-test\celestica\LogicalTest\LogicalTest\bin\Debug\net10.0\LogicalTest.runtimeconfig.json
+C:\Users\TTS USER\Desktop\preinterview-test\celestica\LogicalTest\LogicalTest\bin\Debug\net10.0\LogicalTest.dll
+C:\Users\TTS USER\Desktop\preinterview-test\celestica\LogicalTest\LogicalTest\bin\Debug\net10.0\LogicalTest.pdb
+C:\Users\TTS USER\Desktop\preinterview-test\celestica\LogicalTest\LogicalTest\obj\Debug\net10.0\LogicalTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TTS USER\Desktop\preinterview-test\celestica\LogicalTest\LogicalTest\obj\Debug\net10.0\LogicalTest.AssemblyInfoInputs.cache
+C:\Users\TTS USER\Desktop\preinterview-test\celestica\LogicalTest\LogicalTest\obj\Debug\net10.0\LogicalTest.AssemblyInfo.cs
+C:\Users\TTS USER\Desktop\preinterview-test\celestica\LogicalTest\LogicalTest\obj\Debug\net10.0\LogicalTest.csproj.CoreCompileInputs.cache
+C:\Users\TTS USER\Desktop\preinterview-test\celestica\LogicalTest\LogicalTest\obj\Debug\net10.0\LogicalTest.dll
+C:\Users\TTS USER\Desktop\preinterview-test\celestica\LogicalTest\LogicalTest\obj\Debug\net10.0\refint\LogicalTest.dll
+C:\Users\TTS USER\Desktop\preinterview-test\celestica\LogicalTest\LogicalTest\obj\Debug\net10.0\LogicalTest.pdb
+C:\Users\TTS USER\Desktop\preinterview-test\celestica\LogicalTest\LogicalTest\obj\Debug\net10.0\LogicalTest.genruntimeconfig.cache
+C:\Users\TTS USER\Desktop\preinterview-test\celestica\LogicalTest\LogicalTest\obj\Debug\net10.0\ref\LogicalTest.dll

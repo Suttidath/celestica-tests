@@ -1,0 +1,167 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  background-color: #56637a;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.register-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.register-card {
+  background-color: #f4f6f7;
+  width: 100%;
+  max-width: 440px;
+  padding: 40px 36px;
+  border-radius: 2px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.register-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.register-header h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  font-size: 28px;
+  font-weight: 400;
+  color: #4a5568;
+  margin-bottom: 10px;
+}
+
+.register-header h1 .line {
+  flex: 1;
+  height: 1px;
+  background-color: #c9ced3;
+  max-width: 90px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #9aa1a8;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+  width: 100%;
+}
+
+.form-group.half {
+  width: 50%;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d7dbde;
+  border-radius: 3px;
+  background-color: #ffffff;
+  font-size: 14px;
+  color: #333;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.form-group input::placeholder {
+  color: #a9afb5;
+}
+
+.form-group input:focus {
+  border-color: #6ea8fe;
+}
+
+.form-group input.invalid {
+  border-color: #e05c5c;
+}
+
+.error-message {
+  display: block;
+  color: #e05c5c;
+  font-size: 12px;
+  margin-top: 4px;
+  min-height: 14px;
+}
+
+.btn-register {
+  width: 100%;
+  padding: 13px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 3px;
+  background-color: #63ab45;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-register:hover {
+  background-color: #56943b;
+}
+
+.btn-register:active {
+  background-color: #4a7f32;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  body {
+    background-color: #f4f6f7;
+    padding: 0;
+    align-items: stretch;
+  }
+
+  .register-wrapper {
+    min-height: 100vh;
+  }
+
+  .register-card {
+    max-width: none;
+    width: 100%;
+    min-height: 100vh;
+    padding: 28px;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .form-group.half {
+    width: 100%;
+  }
+
+  .register-header h1 {
+    font-size: 22px;
+    gap: 10px;
+  }
+
+  .register-header h1 .line {
+    max-width: 40px;
+  }
+}
